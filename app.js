@@ -466,7 +466,7 @@ const PARTS = {
     yakgwa: {
         file: 'yakgwa.glb',
         name: '약과',
-        price: 800
+        price: 1000
     },
 
     hodu: {
@@ -496,19 +496,19 @@ const PARTS = {
     chicken: {
         file: 'chicken.glb',
         name: '닭',
-        price: 1500
+        price: 1000
     },
 
     chickenegg: {
         file: 'chicken egg.glb',
         name: '닭알',
-        price: 500
+        price: 1000
     },
 
     chick: {
         file: 'chick.glb',
         name: '병아리',
-        price: 1500
+        price: 1000
     },
 
     lip: {
@@ -520,25 +520,25 @@ const PARTS = {
     peach: {
         file: 'peach.glb',
         name: '복숭아',
-        price: 800
+        price: 1000
     },
 
     apple: {
         file: 'apple.glb',
         name: '사과',
-        price: 800
+        price: 1000
     },
 
     wing_R: {
         file: 'wing_R.glb',
         name: '날개_R',
-        price: 800
+        price: 1000
     },
 
     wing_L: {
         file: 'wing_L.glb',
         name: '날개_L',
-        price: 800
+        price: 1000
     },
 
     wing_R_all: {
@@ -576,6 +576,18 @@ const PARTS = {
         name: '하트마카롱',
         price: 1000
     },
+
+    star_macaroon: {
+        file: 'star_macaroon.glb',
+        name: '별마카롱',
+        price: 1000
+    },
+
+    clover_macaroon: {
+        file: 'clover_macaroon.glb',
+        name: '클로버마카롱',
+        price: 1000
+    },
    
     choco_stick: {
         file: 'choco_stick.glb',
@@ -598,25 +610,25 @@ const PARTS = {
     potato_hotdog: {
         file: 'potato_hotdog.glb',
         name: '감자핫도그',
-        price: 1200
+        price: 1000
     },
 
     hotdog: {
         file: 'hotdog.glb',
         name: '핫도그',
-        price: 1200
+        price: 1000
     },
 
     corn: {
         file: 'corn.glb',
         name: '콘',
-        price: 1200
+        price: 1000
     },
     
     sodduck: {
         file: 'sodduck.glb',
         name: '소떡소떡',
-        price: 1200
+        price: 1000
     },
 
     twister_potato: {
@@ -634,7 +646,7 @@ const PARTS = {
     pizza_seolgi: {
         file: 'pizza_seolgi.glb',
         name: '피자설기',
-        price: 1200
+        price: 1000
     },
 
     dubai: {
@@ -712,25 +724,31 @@ const PARTS = {
     Button_thread: {
         file: 'Button_thread.glb',
         name: '단추_바느질',
-        price: 500
+        price: 1000
     },
 
     Button_thread_v2: {
         file: 'Button_thread_v2.glb',
         name: '단추_바느질_테두리',
-        price: 500
+        price: 1000
     },
 
     Button_star: {
         file: 'Button_star.glb',
         name: '단추_별',
-        price: 500
+        price: 1000
     },
 
     Button_heart: {
         file: 'Button_heart.glb',
         name: '단추_하트',
-        price: 500
+        price: 1000
+    },
+
+    Button_clover: {
+        file: 'Button_clover.glb',
+        name: '단추_클로버',
+        price: 1000
     },
 
     sushi_shrimp: {
@@ -770,7 +788,9 @@ const COLORABLE_PARTS = {
         colors: [
             { name: '블랙', value: '#454545' },
             { name: '화이트', value: '#F2F0EB' },
-            { name: '그레이', value: '#8f8f8f' },    
+            { name: '그레이', value: '#8f8f8f' },
+            { name: '브라운', value: '#755833' },
+            { name: '퍼플', value: '#ba91bd' },            
             { name: '블루', value: '#8ac2d3' },
             { name: '핑크', value: '#E8B7C3' },
             { name: '옐로우', value: '#E8D28B' },
@@ -789,7 +809,9 @@ const COLORABLE_PARTS = {
         colors: [
             { name: '블랙', value: '#454545' },
             { name: '화이트', value: '#F2F0EB' },
-            { name: '그레이', value: '#8f8f8f' },    
+            { name: '그레이', value: '#8f8f8f' },
+            { name: '초코', value: '#755833' },
+            { name: '퍼플', value: '#ba91bd' },            
             { name: '블루', value: '#8ac2d3' },
             { name: '핑크', value: '#E8B7C3' },
             { name: '옐로우', value: '#E8D28B' },
@@ -819,7 +841,44 @@ const COLORABLE_PARTS = {
     },
 
 
-   
+    cookie: {
+        defaultColor: '#BF8D5C',
+        mode: 'selected',
+        targetObjects: [
+            'cookie_body'
+        ],
+        colors: [
+            { name: '블랙', value: '#454545' },
+            { name: '화이트', value: '#F2F0EB' },            
+            { name: '초코', value: '#584021' },                      
+            { name: '블루', value: '#8ac2d3' },
+            { name: '핑크', value: '#E8B7C3' },           
+            { name: '그린', value: '#788b70' },
+            { name: '치즈', value: '#faa82d' },
+            { name: '레드', value: '#d34747' },  
+           
+        ]
+    },
+
+
+    cookie_chips: {
+        defaultColor: '#62493E',
+        mode: 'selected',
+        targetObjects: [
+            'cookie_chips'
+        ],
+        colors: [          
+            { name: '화이트', value: '#F2F0EB'},            
+            { name: '초코', value: '#3f2316' },                      
+            { name: '블루', value: '#8ac2d3' },
+            { name: '핑크', value: '#E8B7C3' },           
+            { name: '그린', value: '#3f493a' },
+            { name: '치즈', value: '#fadeb3' },
+            { name: '레드', value: '#d34747' },  
+           
+        ]
+    },
+
  
     macaroon: {
         defaultColor: '#EEA7B7',
@@ -844,8 +903,40 @@ const COLORABLE_PARTS = {
         ],
         colors: [
             { name: '초코', value: '#755833' },
-            { name: '핑크', value: '#ba91bd' },            
+            { name: '보라', value: '#ba91bd' },            
             { name: '블루', value: '#8FBCCA' },
+           
+        ]
+    },
+
+
+    star_macaroon: {
+        defaultColor: '#FFC94C',
+        mode: 'selected',
+        targetObjects: [
+            'star_macaroon_body'
+        ],
+        colors: [
+            { name: '초코', value: '#755833' },
+            { name: '보라', value: '#ba91bd' },            
+            { name: '블루', value: '#8FBCCA' },
+            { name: '핑크', value: '#EEA7B7' },
+           
+        ]
+    },
+
+
+    clover_macaroon: {
+        defaultColor: '#619163',
+        mode: 'selected',
+        targetObjects: [
+            'clover_macaroon_body'
+        ],
+        colors: [
+            { name: '초코', value: '#755833' },
+            { name: '보라', value: '#ba91bd' },            
+            { name: '블루', value: '#8FBCCA' },
+            { name: '핑크', value: '#EEA7B7' },
            
         ]
     },
@@ -870,7 +961,24 @@ const COLORABLE_PARTS = {
     },
 
 
-    
+    choco_stick: {
+        defaultColor: '#62493E',
+        mode: 'selected',
+        targetObjects: [
+            'choco_stick_body'
+        ],
+        colors: [
+            { name: '블랙', value: '#454545' },
+            { name: '화이트', value: '#F2F0EB' },           
+            { name: '블루', value: '#8ac2d3' },
+            { name: '핑크', value: '#E8B7C3' },           
+            { name: '그린', value: '#788b70' },
+            { name: '치즈', value: '#faa82d' },
+            { name: '레드', value: '#d34747' },  
+           
+        ]
+    },
+
 
     Button_star: {
         defaultColor: '#BA3F3F',
@@ -881,7 +989,9 @@ const COLORABLE_PARTS = {
         colors: [
             { name: '블랙', value: '#454545' },
             { name: '화이트', value: '#F2F0EB' },
-            { name: '그레이', value: '#8f8f8f' },    
+            { name: '그레이', value: '#8f8f8f' },
+            { name: '초코', value: '#755833' },
+            { name: '퍼플', value: '#ba91bd' },            
             { name: '블루', value: '#8ac2d3' },
             { name: '핑크', value: '#E8B7C3' },
             { name: '옐로우', value: '#E8D28B' },
@@ -900,7 +1010,9 @@ const COLORABLE_PARTS = {
         colors: [
             { name: '블랙', value: '#454545' },
             { name: '화이트', value: '#F2F0EB' },
-            { name: '그레이', value: '#8f8f8f' },    
+            { name: '그레이', value: '#8f8f8f' },
+            { name: '초코', value: '#755833' },
+            { name: '퍼플', value: '#ba91bd' },            
             { name: '블루', value: '#8ac2d3' },
             { name: '핑크', value: '#E8B7C3' },
             { name: '옐로우', value: '#E8D28B' },
@@ -926,6 +1038,27 @@ const COLORABLE_PARTS = {
             { name: '핑크', value: '#E8B7C3' },
             { name: '옐로우', value: '#E8D28B' },
             { name: '그린', value: '#A9BCA0' },
+           
+        ]
+    },
+
+
+    Button_clover: {
+        defaultColor: '#619163',
+        mode: 'selected',
+        targetObjects: [
+            'Button_clover_body'
+        ],
+        colors: [
+            { name: '블랙', value: '#454545' },
+            { name: '화이트', value: '#F2F0EB' },
+            { name: '그레이', value: '#8f8f8f' },
+            { name: '초코', value: '#755833' },
+            { name: '퍼플', value: '#ba91bd' },            
+            { name: '블루', value: '#8ac2d3' },
+            { name: '핑크', value: '#E8B7C3' },
+            { name: '옐로우', value: '#E8D28B' },
+            { name: '레드', value: '#BA3F3F' },
            
         ]
     },
@@ -1457,7 +1590,7 @@ const BASE_OPTIONS = {
 
     'case_3botton.glb': {
         name: '3구 케이스',
-        price: -5900
+        price: -4000
     },
 
     'case_4botton.glb': {
@@ -1474,93 +1607,93 @@ const BASE_OPTIONS = {
 
 const ALL_PART_PRICES = {
 
-    'chickenegg.all': 1000,
+    'chickenegg.all': 5000,
 
     'chicken.all': 5000,
 
     'chick.all': 5000,
 
-    'peach.all': 2000,
+    'peach.all': 5000,
 
-    'apple.all': 2000,
+    'apple.all': 5000,
 
-    'cut_strawberry.all': 2000,
+    'cut_strawberry.all': 5000,
 
-    'egg.all': 4000,
+    'egg.all': 5000,
 
-    'takoyaki.all': 4000,
+    'takoyaki.all': 5000,
 
-    'wafle.all': 4000,
+    'wafle.all': 5000,
 
-    'peanut.all': 4000,
+    'peanut.all': 5000,
 
-    'hodu.all': 4000,
+    'hodu.all': 5000,
 
-    'gukhwa.all': 4000,
+    'gukhwa.all': 5000,
 
-    'sibwon.all': 4000,
+    'sibwon.all': 5000,
 
-    'lip.all': 3000,
+    'lip.all': 5000,
 
-    'dubai.all': 3000,
+    'dubai.all': 5000,
 
-    'marshmallow.01.all': 4000,
+    'marshmallow.01.all': 5000,
 
-    'marshmallow.02.all': 4000,
+    'marshmallow.02.all': 5000,
 
-    'macaroon_P.all': 4000,
+    'macaroon_P.all': 5000,
 
-    'macaroon_B.all': 4000,
+    'macaroon_B.all': 5000,
 
-    'macaroon_C.all': 4000,
+    'macaroon_C.all': 5000,
 
-    'pretzel.all': 4000,
+    'pretzel.all': 5000,
 
-    'cookie.all': 4000,
+    'cookie.all': 5000,
 
-    'potato_hotdog.all': 4200,
+    'potato_hotdog.all': 5000,
 
-    'hotdog.all': 4200,
+    'hotdog.all': 5000,
 
-    'corn.all': 4200,
+    'corn.all': 5000,
 
-    'twister_potato.all': 4000,
+    'twister_potato.all': 5000,
 
-    'sodduck.all': 4200,
+    'sodduck.all': 5000,
 
-    'stick_dduck.all': 4000,
+    'stick_dduck.all': 5000,
 
-    'pizza_seolgi.all': 4200,
+    'pizza_seolgi.all': 5000,
 
-    'tri_gimbap.all': 4000,
+    'tri_gimbap.all': 5000,
 
-    'Bok.all': 4000,
+    'Bok.all': 5000,
     
-    'hangwa.all': 4000,
+    'hangwa.all': 5000,
 
-    'color_jeon.all': 4000,
+    'color_jeon.all': 5000,
 
-    'fried_egg.all': 4000,
+    'fried_egg.all': 5000,
 
-    'dimsum.all': 4000,
+    'dimsum.all': 5000,
 
-    'narutomaki.all': 2000,
+    'narutomaki.all': 5000,
 
-    'ramen.all': 4000,
+    'ramen.all': 5000,
 
-    'eggroll.all': 4000,
+    'eggroll.all': 5000,
 
-    'yakgwa.all': 4000,
+    'yakgwa.all': 5000,
 
-    'Button.all': 2000,
+    'Button.all': 5000,
 
-    'Button_thread.all': 4000,
+    'Button_thread.all': 5000,
 
-    'Button_thread_v2.all': 4000,
+    'Button_thread_v2.all': 5000,
 
-    'sushi_shrimp.all': 4200,
+    'sushi_shrimp.all': 5000,
 
-    'bear.all': 4000
+    'bear.all': 5000
 
 };
 
@@ -1572,7 +1705,7 @@ const ALL_PART_PRICES = {
 let baseModel = null;
 
 let selectedBase =
-    'case_3botton.glb';
+    'case.glb';
 
 
 // ============================================================
@@ -2262,12 +2395,15 @@ function(element) {
 
 
     selectedType =
-        element.dataset.type;
+    element.dataset.type;
 
 
-    loadCaps(
-        selectedType
-    );
+// 키캡 타입 요약 갱신
+updatePrice();
+
+loadCaps(
+    selectedType
+);
 
 };
 
@@ -2671,7 +2807,7 @@ function createToppingUI() {
 
         style.textContent = `
             #fomora-topping-panel {
-                display: block;
+    display: none !important;
                 box-sizing: border-box;
                 width: 100%;
                 max-width: 100%;
@@ -2739,7 +2875,44 @@ function createToppingUI() {
 
         document.head.appendChild(style);
     }
+    
 
+    const panel = document.createElement('section');
+    panel.id = 'fomora-topping-panel';
+
+    panel.innerHTML = `
+        <h3 class="topping-title">토핑(와플,마카롱,라면)</h3>
+
+        <p class="topping-description">
+            현재 선택한 KEY에만 토핑이 적용됩니다.
+        </p>
+
+        <label class="topping-label" for="fomora-topping-select">
+            토핑 종류
+        </label>
+
+        <select id="fomora-topping-select" class="topping-select">
+            <option value="none">토핑 없음</option>
+            ${Object.entries(TOPPINGS).map(([key, item]) => `
+                <option value="${key}">
+                    ${item.name} (+${item.price.toLocaleString('ko-KR')}원)
+                </option>
+            `).join('')}
+        </select>
+
+        <button
+            type="button"
+            class="topping-remove"
+            id="fomora-topping-remove"
+        >
+            선택 슬롯의 토핑 제거
+        </button>
+
+        <div
+            class="topping-current"
+            id="fomora-topping-current"
+        ></div>
+    `;
 
     
 
@@ -4206,172 +4379,76 @@ function getSelectedAllPart() {
 }
 
 
+
 // ============================================================
-// 가격
+// 선택 옵션 요약 표시
 // ============================================================
 
 function updatePrice() {
 
-    let partPrice =
-        0;
-
-
-    // 케이스
-
-    const baseOption =
-        BASE_OPTIONS[
-            selectedBase
-        ];
-
-
-    const baseOptionPrice =
-        baseOption
-            ? baseOption.price
-            : 0;
-
-
-    // 축
-
-    const switchOption =
-        SWITCH_OPTIONS[
-            selectedSwitch
-        ];
-
-
-    const switchPrice =
-        switchOption
-            ? switchOption.price
-            : 0;
-
-
-   
-    // 전체 파츠
-
+    // 현재 케이스에서 사용하는 슬롯
     const activeSlots =
-    selectedBase === 'case_3botton.glb'
-        ? [0, 2, 4]
-        : selectedBase === 'case_4botton.glb'
-            ? [0, 2, 4, 6]
-            : [0, 1, 2, 3, 4, 5];
+        selectedBase === 'case_3botton.glb'
+            ? [0, 2, 4]
+            : selectedBase === 'case_4botton.glb'
+                ? [0, 2, 4, 6]
+                : [0, 1, 2, 3, 4, 5];
 
+
+    // 키캡 타입 표시
+    const typeElement =
+        document.getElementById('typeSummary');
+
+    if (typeElement) {
+        typeElement.textContent =
+            `TYPE ${selectedType}`;
+    }
+
+
+    // 파츠 선택 개수 계산
     const selectedAllPart = getSelectedAllPart();
 
+    let partCount = 0;
+
     if (selectedAllPart) {
-        partPrice = ALL_PART_PRICES[selectedAllPart];
+
+        // 전체 배치 파츠를 선택한 경우
+        partCount = activeSlots.length;
+
     } else {
-        // 현재 케이스에서 사용하는 슬롯의 파츠 가격 합산
-        for (const i of activeSlots) {
-            const partName = selectedParts[i];
 
-            if (!partName) continue;
-
-            const partInfo = PARTS[partName];
-
-            if (!partInfo) continue;
-
-            partPrice += partInfo.price;
-        }
-    }
-
-
-    // 현재 케이스에서 사용하는 슬롯의 토핑 가격만 합산
-let toppingPrice = 0;
-
-for (const i of activeSlots) {
-    const toppingName = selectedToppings[i];
-
-    if (!toppingName) continue;
-
-    const toppingInfo = TOPPINGS[toppingName];
-
-    if (!toppingInfo) continue;
-
-    toppingPrice += toppingInfo.price;
-}
-
-// 파츠 가격에 토핑 가격 추가
-partPrice += toppingPrice;
-
-
-
-    // 총 금액
-
-    const totalPrice =
-        BASE_PRICE +
-        baseOptionPrice +
-        switchPrice +
-        partPrice;
-
-
-    // 화면 표시
-
-    const basePriceElement =
-        document.getElementById(
-            'basePrice'
-        );
-
-
-    const switchPriceElement =
-        document.getElementById(
-            'switchPrice'
-        );
-
-
-    const partPriceElement =
-        document.getElementById(
-            'partPrice'
-        );
-
-
-    const totalPriceElement =
-        document.getElementById(
-            'totalPrice'
-        );
-
-
-    if (basePriceElement) {
-
-        basePriceElement.textContent =
-            (
-                BASE_PRICE +
-                baseOptionPrice
-            ).toLocaleString(
-                'ko-KR'
-            ) +
-            '원';
+        // 파츠 또는 토핑이 적용된 슬롯 개수
+        partCount = activeSlots.filter(i => {
+            return (
+                selectedParts[i] ||
+                selectedToppings[i]
+            );
+        }).length;
 
     }
 
 
-   if (switchPriceElement) {
+    const partCountElement =
+        document.getElementById('partCountSummary');
 
-    switchPriceElement.textContent =
-        switchOption
-            ? switchOption.name
-            : '-';
-
-}
-
-
-    if (partPriceElement) {
-
-        partPriceElement.textContent =
-            partPrice.toLocaleString(
-                'ko-KR'
-            ) +
-            '원';
-
+    if (partCountElement) {
+        partCountElement.textContent =
+            `${partCount}개`;
     }
 
 
-    if (totalPriceElement) {
+    // 축 종류 표시
+    const switchOption =
+        SWITCH_OPTIONS[selectedSwitch];
 
-        totalPriceElement.textContent =
-            totalPrice.toLocaleString(
-                'ko-KR'
-            ) +
-            '원';
+    const switchElement =
+        document.getElementById('switchSummary');
 
+    if (switchElement) {
+        switchElement.textContent =
+            switchOption
+                ? switchOption.name
+                : '-';
     }
 
 }
@@ -4437,7 +4514,7 @@ function() {
 async function init() {
 
     await loadBase(
-        'case_3botton.glb'
+        'case.glb'
     );
 
     createToppingUI();
